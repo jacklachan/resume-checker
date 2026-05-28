@@ -1,0 +1,1919 @@
+[
+  {
+    "id": "C001",
+    "name": "Vivaan Kulkarni",
+    "title": "Research Scientist",
+    "summary": "Research Scientist with 6 years building pandas, machine learning, llm systems.",
+    "skills": [
+      "pandas",
+      "machine learning",
+      "llm",
+      "python",
+      "snowflake",
+      "airflow"
+    ],
+    "years_experience": 6,
+    "seniority": "lead",
+    "location": "Bengaluru",
+    "remote_ok": false,
+    "education": "B.Tech CS",
+    "past_roles": [
+      "Research Scientist",
+      "Data Scientist"
+    ],
+    "industries": [
+      "saas",
+      "e-commerce"
+    ],
+    "activity": {
+      "last_active_days_ago": 19,
+      "contributions_last_year": 218,
+      "projects_shipped": 5,
+      "open_source": true,
+      "certifications_last_2y": 1,
+      "avg_tenure_months": 41,
+      "job_switches": 1,
+      "endorsements": 69,
+      "response_rate": 0.7
+    }
+  },
+  {
+    "id": "C002",
+    "name": "Arjun Das",
+    "title": "Data Scientist",
+    "summary": "Data Scientist with 6 years building nlp, pytorch, tensorflow systems.",
+    "skills": [
+      "nlp",
+      "pytorch",
+      "tensorflow",
+      "numpy",
+      "dbt",
+      "kafka"
+    ],
+    "years_experience": 6,
+    "seniority": "lead",
+    "location": "Bengaluru",
+    "remote_ok": true,
+    "education": "B.Tech CS",
+    "past_roles": [
+      "Frontend Engineer",
+      "Senior Data Scientist"
+    ],
+    "industries": [
+      "saas",
+      "e-commerce"
+    ],
+    "activity": {
+      "last_active_days_ago": 82,
+      "contributions_last_year": 40,
+      "projects_shipped": 5,
+      "open_source": true,
+      "certifications_last_2y": 2,
+      "avg_tenure_months": 36,
+      "job_switches": 4,
+      "endorsements": 15,
+      "response_rate": 0.57
+    }
+  },
+  {
+    "id": "C003",
+    "name": "Ishaan Singh",
+    "title": "Data Engineer",
+    "summary": "Data Engineer with 4 years building snowflake, dbt, airflow systems.",
+    "skills": [
+      "snowflake",
+      "dbt",
+      "airflow",
+      "spark",
+      "sql",
+      "python",
+      "terraform"
+    ],
+    "years_experience": 4,
+    "seniority": "senior",
+    "location": "Hyderabad",
+    "remote_ok": false,
+    "education": "M.Tech AI",
+    "past_roles": [
+      "Analytics Engineer",
+      "Data Engineer"
+    ],
+    "industries": [
+      "fintech",
+      "edtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 55,
+      "contributions_last_year": 51,
+      "projects_shipped": 6,
+      "open_source": false,
+      "certifications_last_2y": 2,
+      "avg_tenure_months": 32,
+      "job_switches": 3,
+      "endorsements": 26,
+      "response_rate": 0.46
+    }
+  },
+  {
+    "id": "C004",
+    "name": "Aadhya Iyer",
+    "title": "Applied Scientist",
+    "summary": "Applied Scientist with 2 years building deep learning, llm, machine learning systems.",
+    "skills": [
+      "deep learning",
+      "llm",
+      "machine learning",
+      "pytorch",
+      "pandas",
+      "tensorflow",
+      "terraform"
+    ],
+    "years_experience": 2,
+    "seniority": "mid",
+    "location": "Remote",
+    "remote_ok": true,
+    "education": "B.E.",
+    "past_roles": [
+      "Analytics Engineer",
+      "Frontend Engineer"
+    ],
+    "industries": [
+      "healthtech",
+      "fintech"
+    ],
+    "activity": {
+      "last_active_days_ago": 49,
+      "contributions_last_year": 107,
+      "projects_shipped": 6,
+      "open_source": false,
+      "certifications_last_2y": 2,
+      "avg_tenure_months": 24,
+      "job_switches": 2,
+      "endorsements": 17,
+      "response_rate": 0.47
+    }
+  },
+  {
+    "id": "C005",
+    "name": "Sara Singh",
+    "title": "Data Engineer",
+    "summary": "Data Engineer with 4 years building spark, airflow, kafka systems.",
+    "skills": [
+      "spark",
+      "airflow",
+      "kafka",
+      "sql",
+      "sql",
+      "python",
+      "aws"
+    ],
+    "years_experience": 4,
+    "seniority": "senior",
+    "location": "Delhi NCR",
+    "remote_ok": false,
+    "education": "M.Tech AI",
+    "past_roles": [
+      "Software Engineer",
+      "Data Engineer"
+    ],
+    "industries": [
+      "edtech",
+      "healthtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 98,
+      "contributions_last_year": 50,
+      "projects_shipped": 2,
+      "open_source": true,
+      "certifications_last_2y": 2,
+      "avg_tenure_months": 16,
+      "job_switches": 2,
+      "endorsements": 23,
+      "response_rate": 0.63
+    }
+  },
+  {
+    "id": "C006",
+    "name": "Rohan Menon",
+    "title": "AI Engineer",
+    "summary": "AI Engineer with 9 years building pytorch, pandas, numpy systems.",
+    "skills": [
+      "pytorch",
+      "pandas",
+      "numpy",
+      "nlp",
+      "deep learning",
+      "scikit-learn",
+      "azure"
+    ],
+    "years_experience": 9,
+    "seniority": "principal",
+    "location": "Hyderabad",
+    "remote_ok": true,
+    "education": "B.Tech CS",
+    "past_roles": [
+      "AI Engineer",
+      "ML Engineer"
+    ],
+    "industries": [
+      "fintech",
+      "e-commerce"
+    ],
+    "activity": {
+      "last_active_days_ago": 8,
+      "contributions_last_year": 235,
+      "projects_shipped": 5,
+      "open_source": true,
+      "certifications_last_2y": 3,
+      "avg_tenure_months": 20,
+      "job_switches": 3,
+      "endorsements": 55,
+      "response_rate": 0.68
+    }
+  },
+  {
+    "id": "C007",
+    "name": "Ishaan Mehta",
+    "title": "Analytics Engineer",
+    "summary": "Analytics Engineer with 5 years building airflow, dbt, data engineering systems.",
+    "skills": [
+      "airflow",
+      "dbt",
+      "data engineering",
+      "spark",
+      "python",
+      "sql",
+      "gcp"
+    ],
+    "years_experience": 5,
+    "seniority": "senior",
+    "location": "Bengaluru",
+    "remote_ok": true,
+    "education": "B.Tech CS",
+    "past_roles": [
+      "Machine Learning Engineer",
+      "Research Scientist"
+    ],
+    "industries": [
+      "e-commerce",
+      "fintech"
+    ],
+    "activity": {
+      "last_active_days_ago": 68,
+      "contributions_last_year": 32,
+      "projects_shipped": 2,
+      "open_source": false,
+      "certifications_last_2y": 1,
+      "avg_tenure_months": 27,
+      "job_switches": 3,
+      "endorsements": 22,
+      "response_rate": 0.65
+    }
+  },
+  {
+    "id": "C008",
+    "name": "Kiara Singh",
+    "title": "Software Engineer",
+    "summary": "Software Engineer with 8 years building go, postgresql, microservices systems.",
+    "skills": [
+      "go",
+      "postgresql",
+      "microservices",
+      "kubernetes",
+      "terraform",
+      "gcp"
+    ],
+    "years_experience": 8,
+    "seniority": "principal",
+    "location": "Hyderabad",
+    "remote_ok": true,
+    "education": "MSc Data Science",
+    "past_roles": [
+      "Data Engineer",
+      "AI Engineer"
+    ],
+    "industries": [
+      "saas",
+      "fintech"
+    ],
+    "activity": {
+      "last_active_days_ago": 39,
+      "contributions_last_year": 76,
+      "projects_shipped": 6,
+      "open_source": true,
+      "certifications_last_2y": 2,
+      "avg_tenure_months": 31,
+      "job_switches": 2,
+      "endorsements": 10,
+      "response_rate": 0.67
+    }
+  },
+  {
+    "id": "C009",
+    "name": "Arjun Joshi",
+    "title": "Senior Data Scientist",
+    "summary": "Senior Data Scientist with 5 years building python, llm, tensorflow systems.",
+    "skills": [
+      "python",
+      "llm",
+      "tensorflow",
+      "pandas",
+      "kafka",
+      "data engineering"
+    ],
+    "years_experience": 5,
+    "seniority": "senior",
+    "location": "Pune",
+    "remote_ok": true,
+    "education": "self-taught",
+    "past_roles": [
+      "Data Engineer",
+      "Analytics Engineer"
+    ],
+    "industries": [
+      "edtech",
+      "healthtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 5,
+      "contributions_last_year": 217,
+      "projects_shipped": 8,
+      "open_source": true,
+      "certifications_last_2y": 2,
+      "avg_tenure_months": 21,
+      "job_switches": 3,
+      "endorsements": 67,
+      "response_rate": 0.79
+    }
+  },
+  {
+    "id": "C010",
+    "name": "Ananya Reddy",
+    "title": "ML Engineer",
+    "summary": "ML Engineer with 2 years building deep learning, machine learning, pandas systems.",
+    "skills": [
+      "deep learning",
+      "machine learning",
+      "pandas",
+      "nlp",
+      "scikit-learn",
+      "pytorch",
+      "aws"
+    ],
+    "years_experience": 2,
+    "seniority": "mid",
+    "location": "Hyderabad",
+    "remote_ok": true,
+    "education": "M.Tech AI",
+    "past_roles": [
+      "Software Engineer",
+      "Full-Stack Engineer"
+    ],
+    "industries": [
+      "e-commerce",
+      "saas"
+    ],
+    "activity": {
+      "last_active_days_ago": 40,
+      "contributions_last_year": 73,
+      "projects_shipped": 6,
+      "open_source": false,
+      "certifications_last_2y": 1,
+      "avg_tenure_months": 22,
+      "job_switches": 2,
+      "endorsements": 29,
+      "response_rate": 0.59
+    }
+  },
+  {
+    "id": "C011",
+    "name": "Aditya Reddy",
+    "title": "Platform Engineer",
+    "summary": "Platform Engineer with 5 years building java, microservices, postgresql systems.",
+    "skills": [
+      "java",
+      "microservices",
+      "postgresql",
+      "kubernetes",
+      "aws",
+      "gcp"
+    ],
+    "years_experience": 5,
+    "seniority": "senior",
+    "location": "Delhi NCR",
+    "remote_ok": true,
+    "education": "self-taught",
+    "past_roles": [
+      "Data Scientist",
+      "Software Engineer"
+    ],
+    "industries": [
+      "fintech",
+      "healthtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 109,
+      "contributions_last_year": 28,
+      "projects_shipped": 3,
+      "open_source": true,
+      "certifications_last_2y": 0,
+      "avg_tenure_months": 28,
+      "job_switches": 4,
+      "endorsements": 30,
+      "response_rate": 0.42
+    }
+  },
+  {
+    "id": "C012",
+    "name": "Rohan Nair",
+    "title": "Applied Scientist",
+    "summary": "Applied Scientist with 5 years building machine learning, pandas, deep learning systems.",
+    "skills": [
+      "machine learning",
+      "pandas",
+      "deep learning",
+      "scikit-learn",
+      "llm",
+      "tensorflow",
+      "gcp"
+    ],
+    "years_experience": 5,
+    "seniority": "senior",
+    "location": "Bengaluru",
+    "remote_ok": true,
+    "education": "M.Tech AI",
+    "past_roles": [
+      "Software Engineer",
+      "Data Scientist"
+    ],
+    "industries": [
+      "healthtech",
+      "saas"
+    ],
+    "activity": {
+      "last_active_days_ago": 87,
+      "contributions_last_year": 84,
+      "projects_shipped": 5,
+      "open_source": true,
+      "certifications_last_2y": 0,
+      "avg_tenure_months": 16,
+      "job_switches": 4,
+      "endorsements": 21,
+      "response_rate": 0.63
+    }
+  },
+  {
+    "id": "C013",
+    "name": "Sneha Menon",
+    "title": "Frontend Engineer",
+    "summary": "Frontend Engineer with 3 years building graphql, javascript, node.js systems.",
+    "skills": [
+      "graphql",
+      "javascript",
+      "node.js",
+      "react",
+      "python"
+    ],
+    "years_experience": 3,
+    "seniority": "mid",
+    "location": "Bengaluru",
+    "remote_ok": true,
+    "education": "self-taught",
+    "past_roles": [
+      "Full-Stack Engineer",
+      "Research Scientist"
+    ],
+    "industries": [
+      "edtech",
+      "healthtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 130,
+      "contributions_last_year": 36,
+      "projects_shipped": 2,
+      "open_source": true,
+      "certifications_last_2y": 0,
+      "avg_tenure_months": 25,
+      "job_switches": 2,
+      "endorsements": 29,
+      "response_rate": 0.4
+    }
+  },
+  {
+    "id": "C014",
+    "name": "Kiara Gupta",
+    "title": "Data Engineer",
+    "summary": "Data Engineer with 4 years building kafka, spark, data engineering systems.",
+    "skills": [
+      "kafka",
+      "spark",
+      "data engineering",
+      "sql",
+      "python",
+      "sql",
+      "terraform"
+    ],
+    "years_experience": 4,
+    "seniority": "senior",
+    "location": "Remote",
+    "remote_ok": true,
+    "education": "M.Tech AI",
+    "past_roles": [
+      "AI Engineer",
+      "Machine Learning Engineer"
+    ],
+    "industries": [
+      "healthtech",
+      "saas"
+    ],
+    "activity": {
+      "last_active_days_ago": 60,
+      "contributions_last_year": 120,
+      "projects_shipped": 2,
+      "open_source": true,
+      "certifications_last_2y": 0,
+      "avg_tenure_months": 29,
+      "job_switches": 2,
+      "endorsements": 14,
+      "response_rate": 0.63
+    }
+  },
+  {
+    "id": "C015",
+    "name": "Tara Rao",
+    "title": "Applied Scientist",
+    "summary": "Applied Scientist with 2 years building machine learning, tensorflow, nlp systems.",
+    "skills": [
+      "machine learning",
+      "tensorflow",
+      "nlp",
+      "scikit-learn",
+      "pandas",
+      "pytorch",
+      "ci/cd"
+    ],
+    "years_experience": 2,
+    "seniority": "mid",
+    "location": "Pune",
+    "remote_ok": true,
+    "education": "self-taught",
+    "past_roles": [
+      "ML Engineer",
+      "Research Scientist"
+    ],
+    "industries": [
+      "edtech",
+      "healthtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 9,
+      "contributions_last_year": 211,
+      "projects_shipped": 8,
+      "open_source": true,
+      "certifications_last_2y": 1,
+      "avg_tenure_months": 23,
+      "job_switches": 3,
+      "endorsements": 47,
+      "response_rate": 0.72
+    }
+  },
+  {
+    "id": "C016",
+    "name": "Rohan Patel",
+    "title": "Backend Engineer",
+    "summary": "Backend Engineer with 6 years building docker, microservices, java systems.",
+    "skills": [
+      "docker",
+      "microservices",
+      "java",
+      "go",
+      "azure",
+      "terraform"
+    ],
+    "years_experience": 6,
+    "seniority": "lead",
+    "location": "Pune",
+    "remote_ok": true,
+    "education": "M.Tech AI",
+    "past_roles": [
+      "Research Scientist",
+      "Software Engineer"
+    ],
+    "industries": [
+      "saas",
+      "healthtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 327,
+      "contributions_last_year": 9,
+      "projects_shipped": 2,
+      "open_source": false,
+      "certifications_last_2y": 0,
+      "avg_tenure_months": 6,
+      "job_switches": 7,
+      "endorsements": 5,
+      "response_rate": 0.12
+    }
+  },
+  {
+    "id": "C017",
+    "name": "Nisha Bose",
+    "title": "Software Engineer",
+    "summary": "Software Engineer with 6 years building microservices, postgresql, java systems.",
+    "skills": [
+      "microservices",
+      "postgresql",
+      "java",
+      "rest api",
+      "azure",
+      "gcp"
+    ],
+    "years_experience": 6,
+    "seniority": "lead",
+    "location": "Hyderabad",
+    "remote_ok": true,
+    "education": "B.E.",
+    "past_roles": [
+      "Analytics Engineer",
+      "Software Engineer"
+    ],
+    "industries": [
+      "edtech",
+      "e-commerce"
+    ],
+    "activity": {
+      "last_active_days_ago": 652,
+      "contributions_last_year": 14,
+      "projects_shipped": 2,
+      "open_source": false,
+      "certifications_last_2y": 0,
+      "avg_tenure_months": 5,
+      "job_switches": 8,
+      "endorsements": 7,
+      "response_rate": 0.24
+    }
+  },
+  {
+    "id": "C018",
+    "name": "Saanvi Mehta",
+    "title": "Backend Engineer",
+    "summary": "Backend Engineer with 4 years building docker, rest api, go systems.",
+    "skills": [
+      "docker",
+      "rest api",
+      "go",
+      "postgresql",
+      "gcp",
+      "aws"
+    ],
+    "years_experience": 4,
+    "seniority": "senior",
+    "location": "Remote",
+    "remote_ok": true,
+    "education": "M.Tech AI",
+    "past_roles": [
+      "Applied Scientist",
+      "Software Engineer"
+    ],
+    "industries": [
+      "fintech",
+      "edtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 274,
+      "contributions_last_year": 14,
+      "projects_shipped": 1,
+      "open_source": false,
+      "certifications_last_2y": 0,
+      "avg_tenure_months": 9,
+      "job_switches": 8,
+      "endorsements": 3,
+      "response_rate": 0.22
+    }
+  },
+  {
+    "id": "C019",
+    "name": "Neha Mehta",
+    "title": "Full-Stack Engineer",
+    "summary": "Full-Stack Engineer with 2 years building typescript, node.js, javascript systems.",
+    "skills": [
+      "typescript",
+      "node.js",
+      "javascript",
+      "react",
+      "python"
+    ],
+    "years_experience": 2,
+    "seniority": "mid",
+    "location": "Delhi NCR",
+    "remote_ok": true,
+    "education": "M.Tech AI",
+    "past_roles": [
+      "Platform Engineer",
+      "Data Engineer"
+    ],
+    "industries": [
+      "saas",
+      "e-commerce"
+    ],
+    "activity": {
+      "last_active_days_ago": 524,
+      "contributions_last_year": 14,
+      "projects_shipped": 2,
+      "open_source": false,
+      "certifications_last_2y": 0,
+      "avg_tenure_months": 10,
+      "job_switches": 8,
+      "endorsements": 6,
+      "response_rate": 0.25
+    }
+  },
+  {
+    "id": "C020",
+    "name": "Kiara Rao",
+    "title": "Backend Engineer",
+    "summary": "Backend Engineer with 5 years building kubernetes, postgresql, microservices systems.",
+    "skills": [
+      "kubernetes",
+      "postgresql",
+      "microservices",
+      "go",
+      "azure",
+      "terraform"
+    ],
+    "years_experience": 5,
+    "seniority": "senior",
+    "location": "Hyderabad",
+    "remote_ok": false,
+    "education": "B.Tech CS",
+    "past_roles": [
+      "Research Scientist",
+      "Full-Stack Engineer"
+    ],
+    "industries": [
+      "e-commerce",
+      "saas"
+    ],
+    "activity": {
+      "last_active_days_ago": 89,
+      "contributions_last_year": 62,
+      "projects_shipped": 4,
+      "open_source": false,
+      "certifications_last_2y": 0,
+      "avg_tenure_months": 18,
+      "job_switches": 2,
+      "endorsements": 15,
+      "response_rate": 0.45
+    }
+  },
+  {
+    "id": "C021",
+    "name": "Sameer Patel",
+    "title": "Software Engineer",
+    "summary": "Software Engineer with 1 years building go, microservices, docker systems.",
+    "skills": [
+      "go",
+      "microservices",
+      "docker",
+      "java",
+      "ci/cd",
+      "terraform"
+    ],
+    "years_experience": 1,
+    "seniority": "junior",
+    "location": "Pune",
+    "remote_ok": true,
+    "education": "B.Tech CS",
+    "past_roles": [
+      "Research Scientist",
+      "Senior Data Scientist"
+    ],
+    "industries": [
+      "saas",
+      "healthtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 505,
+      "contributions_last_year": 12,
+      "projects_shipped": 1,
+      "open_source": false,
+      "certifications_last_2y": 0,
+      "avg_tenure_months": 8,
+      "job_switches": 8,
+      "endorsements": 3,
+      "response_rate": 0.15
+    }
+  },
+  {
+    "id": "C022",
+    "name": "Ira Iyer",
+    "title": "Data Engineer",
+    "summary": "Data Engineer with 5 years building snowflake, kafka, sql systems.",
+    "skills": [
+      "snowflake",
+      "kafka",
+      "sql",
+      "data engineering",
+      "python",
+      "sql",
+      "terraform"
+    ],
+    "years_experience": 5,
+    "seniority": "senior",
+    "location": "Remote",
+    "remote_ok": true,
+    "education": "MSc Data Science",
+    "past_roles": [
+      "Data Scientist",
+      "ML Engineer"
+    ],
+    "industries": [
+      "saas",
+      "fintech"
+    ],
+    "activity": {
+      "last_active_days_ago": 66,
+      "contributions_last_year": 26,
+      "projects_shipped": 4,
+      "open_source": true,
+      "certifications_last_2y": 0,
+      "avg_tenure_months": 28,
+      "job_switches": 3,
+      "endorsements": 18,
+      "response_rate": 0.6
+    }
+  },
+  {
+    "id": "C023",
+    "name": "Rahul Patel",
+    "title": "Data Engineer",
+    "summary": "Data Engineer with 6 years building airflow, spark, sql systems.",
+    "skills": [
+      "airflow",
+      "spark",
+      "sql",
+      "snowflake",
+      "python",
+      "sql",
+      "gcp"
+    ],
+    "years_experience": 6,
+    "seniority": "lead",
+    "location": "Pune",
+    "remote_ok": true,
+    "education": "self-taught",
+    "past_roles": [
+      "Platform Engineer",
+      "Full-Stack Engineer"
+    ],
+    "industries": [
+      "fintech",
+      "healthtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 59,
+      "contributions_last_year": 50,
+      "projects_shipped": 3,
+      "open_source": false,
+      "certifications_last_2y": 0,
+      "avg_tenure_months": 32,
+      "job_switches": 2,
+      "endorsements": 22,
+      "response_rate": 0.58
+    }
+  },
+  {
+    "id": "C024",
+    "name": "Sara Nair",
+    "title": "Senior Data Scientist",
+    "summary": "Senior Data Scientist with 7 years building numpy, python, tensorflow systems.",
+    "skills": [
+      "numpy",
+      "python",
+      "tensorflow",
+      "scikit-learn",
+      "dbt",
+      "data engineering"
+    ],
+    "years_experience": 7,
+    "seniority": "lead",
+    "location": "Delhi NCR",
+    "remote_ok": false,
+    "education": "B.E.",
+    "past_roles": [
+      "Analytics Engineer",
+      "Research Scientist"
+    ],
+    "industries": [
+      "e-commerce",
+      "fintech"
+    ],
+    "activity": {
+      "last_active_days_ago": 39,
+      "contributions_last_year": 95,
+      "projects_shipped": 3,
+      "open_source": true,
+      "certifications_last_2y": 1,
+      "avg_tenure_months": 35,
+      "job_switches": 4,
+      "endorsements": 11,
+      "response_rate": 0.62
+    }
+  },
+  {
+    "id": "C025",
+    "name": "Manish Khan",
+    "title": "Data Engineer",
+    "summary": "Data Engineer with 5 years building sql, data engineering, dbt systems.",
+    "skills": [
+      "sql",
+      "data engineering",
+      "dbt",
+      "kafka",
+      "sql",
+      "python",
+      "terraform"
+    ],
+    "years_experience": 5,
+    "seniority": "senior",
+    "location": "Delhi NCR",
+    "remote_ok": true,
+    "education": "M.Tech AI",
+    "past_roles": [
+      "Full-Stack Engineer",
+      "ML Engineer"
+    ],
+    "industries": [
+      "e-commerce",
+      "saas"
+    ],
+    "activity": {
+      "last_active_days_ago": 65,
+      "contributions_last_year": 113,
+      "projects_shipped": 6,
+      "open_source": false,
+      "certifications_last_2y": 1,
+      "avg_tenure_months": 33,
+      "job_switches": 4,
+      "endorsements": 23,
+      "response_rate": 0.49
+    }
+  },
+  {
+    "id": "C026",
+    "name": "Kiara Kulkarni",
+    "title": "Software Engineer",
+    "summary": "Software Engineer with 3 years building postgresql, kubernetes, microservices systems.",
+    "skills": [
+      "postgresql",
+      "kubernetes",
+      "microservices",
+      "rest api",
+      "aws",
+      "terraform"
+    ],
+    "years_experience": 3,
+    "seniority": "mid",
+    "location": "Delhi NCR",
+    "remote_ok": false,
+    "education": "B.Tech CS",
+    "past_roles": [
+      "AI Engineer",
+      "Platform Engineer"
+    ],
+    "industries": [
+      "saas",
+      "edtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 417,
+      "contributions_last_year": 11,
+      "projects_shipped": 1,
+      "open_source": false,
+      "certifications_last_2y": 0,
+      "avg_tenure_months": 6,
+      "job_switches": 6,
+      "endorsements": 4,
+      "response_rate": 0.17
+    }
+  },
+  {
+    "id": "C027",
+    "name": "Sneha Mehta",
+    "title": "Full-Stack Engineer",
+    "summary": "Full-Stack Engineer with 2 years building node.js, graphql, typescript systems.",
+    "skills": [
+      "node.js",
+      "graphql",
+      "typescript",
+      "javascript",
+      "python"
+    ],
+    "years_experience": 2,
+    "seniority": "mid",
+    "location": "Pune",
+    "remote_ok": true,
+    "education": "self-taught",
+    "past_roles": [
+      "Senior Data Scientist",
+      "Full-Stack Engineer"
+    ],
+    "industries": [
+      "saas",
+      "e-commerce"
+    ],
+    "activity": {
+      "last_active_days_ago": 449,
+      "contributions_last_year": 9,
+      "projects_shipped": 2,
+      "open_source": false,
+      "certifications_last_2y": 0,
+      "avg_tenure_months": 8,
+      "job_switches": 6,
+      "endorsements": 7,
+      "response_rate": 0.17
+    }
+  },
+  {
+    "id": "C028",
+    "name": "Sara Rao",
+    "title": "ML Engineer",
+    "summary": "ML Engineer with 5 years building pytorch, machine learning, numpy systems.",
+    "skills": [
+      "pytorch",
+      "machine learning",
+      "numpy",
+      "deep learning",
+      "python",
+      "tensorflow",
+      "gcp"
+    ],
+    "years_experience": 5,
+    "seniority": "senior",
+    "location": "Pune",
+    "remote_ok": true,
+    "education": "M.Tech AI",
+    "past_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "industries": [
+      "edtech",
+      "healthtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 143,
+      "contributions_last_year": 55,
+      "projects_shipped": 6,
+      "open_source": false,
+      "certifications_last_2y": 2,
+      "avg_tenure_months": 33,
+      "job_switches": 3,
+      "endorsements": 11,
+      "response_rate": 0.63
+    }
+  },
+  {
+    "id": "C029",
+    "name": "Riya Patel",
+    "title": "Senior Data Scientist",
+    "summary": "Senior Data Scientist with 2 years building python, pandas, tensorflow systems.",
+    "skills": [
+      "python",
+      "pandas",
+      "tensorflow",
+      "nlp",
+      "spark",
+      "dbt"
+    ],
+    "years_experience": 2,
+    "seniority": "mid",
+    "location": "Bengaluru",
+    "remote_ok": true,
+    "education": "B.Tech CS",
+    "past_roles": [
+      "Backend Engineer",
+      "Software Engineer"
+    ],
+    "industries": [
+      "fintech",
+      "healthtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 92,
+      "contributions_last_year": 80,
+      "projects_shipped": 5,
+      "open_source": false,
+      "certifications_last_2y": 0,
+      "avg_tenure_months": 15,
+      "job_switches": 3,
+      "endorsements": 23,
+      "response_rate": 0.35
+    }
+  },
+  {
+    "id": "C030",
+    "name": "Myra Bose",
+    "title": "Research Scientist",
+    "summary": "Research Scientist with 6 years building machine learning, pytorch, numpy systems.",
+    "skills": [
+      "machine learning",
+      "pytorch",
+      "numpy",
+      "tensorflow",
+      "kafka",
+      "data engineering"
+    ],
+    "years_experience": 6,
+    "seniority": "lead",
+    "location": "Delhi NCR",
+    "remote_ok": false,
+    "education": "B.Tech CS",
+    "past_roles": [
+      "Frontend Engineer",
+      "AI Engineer"
+    ],
+    "industries": [
+      "healthtech",
+      "e-commerce"
+    ],
+    "activity": {
+      "last_active_days_ago": 117,
+      "contributions_last_year": 77,
+      "projects_shipped": 5,
+      "open_source": true,
+      "certifications_last_2y": 2,
+      "avg_tenure_months": 27,
+      "job_switches": 3,
+      "endorsements": 26,
+      "response_rate": 0.55
+    }
+  },
+  {
+    "id": "C031",
+    "name": "Saanvi Gupta",
+    "title": "Frontend Engineer",
+    "summary": "Frontend Engineer with 4 years building typescript, graphql, react systems.",
+    "skills": [
+      "typescript",
+      "graphql",
+      "react",
+      "javascript",
+      "python"
+    ],
+    "years_experience": 4,
+    "seniority": "senior",
+    "location": "Remote",
+    "remote_ok": true,
+    "education": "M.Tech AI",
+    "past_roles": [
+      "Data Scientist",
+      "Frontend Engineer"
+    ],
+    "industries": [
+      "edtech",
+      "healthtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 681,
+      "contributions_last_year": 9,
+      "projects_shipped": 0,
+      "open_source": false,
+      "certifications_last_2y": 0,
+      "avg_tenure_months": 5,
+      "job_switches": 6,
+      "endorsements": 4,
+      "response_rate": 0.21
+    }
+  },
+  {
+    "id": "C032",
+    "name": "Neha Nair",
+    "title": "Data Scientist",
+    "summary": "Data Scientist with 2 years building pandas, pytorch, deep learning systems.",
+    "skills": [
+      "pandas",
+      "pytorch",
+      "deep learning",
+      "scikit-learn",
+      "kafka",
+      "spark"
+    ],
+    "years_experience": 2,
+    "seniority": "mid",
+    "location": "Remote",
+    "remote_ok": false,
+    "education": "self-taught",
+    "past_roles": [
+      "Analytics Engineer",
+      "Data Engineer"
+    ],
+    "industries": [
+      "saas",
+      "fintech"
+    ],
+    "activity": {
+      "last_active_days_ago": 98,
+      "contributions_last_year": 96,
+      "projects_shipped": 6,
+      "open_source": false,
+      "certifications_last_2y": 1,
+      "avg_tenure_months": 17,
+      "job_switches": 3,
+      "endorsements": 30,
+      "response_rate": 0.42
+    }
+  },
+  {
+    "id": "C033",
+    "name": "Akash Patel",
+    "title": "Backend Engineer",
+    "summary": "Backend Engineer with 1 years building microservices, docker, rest api systems.",
+    "skills": [
+      "microservices",
+      "docker",
+      "rest api",
+      "postgresql",
+      "aws",
+      "ci/cd"
+    ],
+    "years_experience": 1,
+    "seniority": "junior",
+    "location": "Delhi NCR",
+    "remote_ok": true,
+    "education": "MSc Data Science",
+    "past_roles": [
+      "ML Engineer",
+      "Data Engineer"
+    ],
+    "industries": [
+      "e-commerce",
+      "saas"
+    ],
+    "activity": {
+      "last_active_days_ago": 241,
+      "contributions_last_year": 5,
+      "projects_shipped": 1,
+      "open_source": false,
+      "certifications_last_2y": 0,
+      "avg_tenure_months": 8,
+      "job_switches": 7,
+      "endorsements": 4,
+      "response_rate": 0.05
+    }
+  },
+  {
+    "id": "C034",
+    "name": "Tara Khan",
+    "title": "Full-Stack Engineer",
+    "summary": "Full-Stack Engineer with 6 years building javascript, typescript, node.js systems.",
+    "skills": [
+      "javascript",
+      "typescript",
+      "node.js",
+      "react",
+      "rest api"
+    ],
+    "years_experience": 6,
+    "seniority": "lead",
+    "location": "Remote",
+    "remote_ok": false,
+    "education": "B.Tech CS",
+    "past_roles": [
+      "Software Engineer",
+      "Analytics Engineer"
+    ],
+    "industries": [
+      "saas",
+      "edtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 237,
+      "contributions_last_year": 14,
+      "projects_shipped": 0,
+      "open_source": false,
+      "certifications_last_2y": 0,
+      "avg_tenure_months": 6,
+      "job_switches": 6,
+      "endorsements": 5,
+      "response_rate": 0.03
+    }
+  },
+  {
+    "id": "C035",
+    "name": "Ananya Singh",
+    "title": "Applied Scientist",
+    "summary": "Applied Scientist with 4 years building pandas, nlp, scikit-learn systems.",
+    "skills": [
+      "pandas",
+      "nlp",
+      "scikit-learn",
+      "numpy",
+      "pytorch",
+      "python",
+      "gcp"
+    ],
+    "years_experience": 4,
+    "seniority": "senior",
+    "location": "Delhi NCR",
+    "remote_ok": true,
+    "education": "MSc Data Science",
+    "past_roles": [
+      "ML Engineer",
+      "AI Engineer"
+    ],
+    "industries": [
+      "fintech",
+      "saas"
+    ],
+    "activity": {
+      "last_active_days_ago": 132,
+      "contributions_last_year": 109,
+      "projects_shipped": 5,
+      "open_source": true,
+      "certifications_last_2y": 2,
+      "avg_tenure_months": 33,
+      "job_switches": 2,
+      "endorsements": 30,
+      "response_rate": 0.36
+    }
+  },
+  {
+    "id": "C036",
+    "name": "Aadhya Iyer",
+    "title": "Data Engineer",
+    "summary": "Data Engineer with 5 years building data engineering, dbt, airflow systems.",
+    "skills": [
+      "data engineering",
+      "dbt",
+      "airflow",
+      "snowflake",
+      "sql",
+      "python",
+      "terraform"
+    ],
+    "years_experience": 5,
+    "seniority": "senior",
+    "location": "Remote",
+    "remote_ok": true,
+    "education": "self-taught",
+    "past_roles": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ],
+    "industries": [
+      "e-commerce",
+      "edtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 57,
+      "contributions_last_year": 69,
+      "projects_shipped": 3,
+      "open_source": false,
+      "certifications_last_2y": 2,
+      "avg_tenure_months": 18,
+      "job_switches": 2,
+      "endorsements": 16,
+      "response_rate": 0.61
+    }
+  },
+  {
+    "id": "C037",
+    "name": "Divya Verma",
+    "title": "AI Engineer",
+    "summary": "AI Engineer with 9 years building deep learning, scikit-learn, pandas systems.",
+    "skills": [
+      "deep learning",
+      "scikit-learn",
+      "pandas",
+      "numpy",
+      "llm",
+      "tensorflow",
+      "ci/cd"
+    ],
+    "years_experience": 9,
+    "seniority": "principal",
+    "location": "Remote",
+    "remote_ok": true,
+    "education": "M.Tech AI",
+    "past_roles": [
+      "Data Engineer",
+      "Machine Learning Engineer"
+    ],
+    "industries": [
+      "healthtech",
+      "e-commerce"
+    ],
+    "activity": {
+      "last_active_days_ago": 68,
+      "contributions_last_year": 109,
+      "projects_shipped": 3,
+      "open_source": false,
+      "certifications_last_2y": 0,
+      "avg_tenure_months": 27,
+      "job_switches": 2,
+      "endorsements": 18,
+      "response_rate": 0.6
+    }
+  },
+  {
+    "id": "C038",
+    "name": "Reyansh Kulkarni",
+    "title": "Platform Engineer",
+    "summary": "Platform Engineer with 3 years building java, postgresql, microservices systems.",
+    "skills": [
+      "java",
+      "postgresql",
+      "microservices",
+      "kubernetes",
+      "gcp",
+      "terraform"
+    ],
+    "years_experience": 3,
+    "seniority": "mid",
+    "location": "Delhi NCR",
+    "remote_ok": true,
+    "education": "B.E.",
+    "past_roles": [
+      "Software Engineer",
+      "Platform Engineer"
+    ],
+    "industries": [
+      "saas",
+      "fintech"
+    ],
+    "activity": {
+      "last_active_days_ago": 140,
+      "contributions_last_year": 120,
+      "projects_shipped": 4,
+      "open_source": true,
+      "certifications_last_2y": 2,
+      "avg_tenure_months": 26,
+      "job_switches": 4,
+      "endorsements": 10,
+      "response_rate": 0.64
+    }
+  },
+  {
+    "id": "C039",
+    "name": "Nisha Reddy",
+    "title": "Machine Learning Engineer",
+    "summary": "Machine Learning Engineer with 9 years building pytorch, tensorflow, numpy systems.",
+    "skills": [
+      "pytorch",
+      "tensorflow",
+      "numpy",
+      "nlp",
+      "python",
+      "scikit-learn",
+      "aws"
+    ],
+    "years_experience": 9,
+    "seniority": "principal",
+    "location": "Hyderabad",
+    "remote_ok": true,
+    "education": "MSc Data Science",
+    "past_roles": [
+      "Backend Engineer",
+      "Software Engineer"
+    ],
+    "industries": [
+      "healthtech",
+      "edtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 10,
+      "contributions_last_year": 134,
+      "projects_shipped": 4,
+      "open_source": true,
+      "certifications_last_2y": 3,
+      "avg_tenure_months": 21,
+      "job_switches": 2,
+      "endorsements": 42,
+      "response_rate": 0.73
+    }
+  },
+  {
+    "id": "C040",
+    "name": "Anika Reddy",
+    "title": "AI Engineer",
+    "summary": "AI Engineer with 6 years building numpy, llm, pytorch systems.",
+    "skills": [
+      "numpy",
+      "llm",
+      "pytorch",
+      "scikit-learn",
+      "tensorflow",
+      "machine learning",
+      "gcp"
+    ],
+    "years_experience": 6,
+    "seniority": "lead",
+    "location": "Remote",
+    "remote_ok": false,
+    "education": "self-taught",
+    "past_roles": [
+      "Data Scientist",
+      "Software Engineer"
+    ],
+    "industries": [
+      "saas",
+      "e-commerce"
+    ],
+    "activity": {
+      "last_active_days_ago": 85,
+      "contributions_last_year": 105,
+      "projects_shipped": 2,
+      "open_source": false,
+      "certifications_last_2y": 1,
+      "avg_tenure_months": 23,
+      "job_switches": 4,
+      "endorsements": 25,
+      "response_rate": 0.36
+    }
+  },
+  {
+    "id": "C041",
+    "name": "Ira Bose",
+    "title": "Research Scientist",
+    "summary": "Research Scientist with 4 years building pytorch, llm, scikit-learn systems.",
+    "skills": [
+      "pytorch",
+      "llm",
+      "scikit-learn",
+      "python",
+      "spark",
+      "data engineering"
+    ],
+    "years_experience": 4,
+    "seniority": "senior",
+    "location": "Bengaluru",
+    "remote_ok": false,
+    "education": "MSc Data Science",
+    "past_roles": [
+      "Full-Stack Engineer",
+      "Data Scientist"
+    ],
+    "industries": [
+      "healthtech",
+      "e-commerce"
+    ],
+    "activity": {
+      "last_active_days_ago": 10,
+      "contributions_last_year": 131,
+      "projects_shipped": 10,
+      "open_source": true,
+      "certifications_last_2y": 3,
+      "avg_tenure_months": 20,
+      "job_switches": 3,
+      "endorsements": 75,
+      "response_rate": 0.84
+    }
+  },
+  {
+    "id": "C042",
+    "name": "Krishna Singh",
+    "title": "Research Scientist",
+    "summary": "Research Scientist with 2 years building numpy, tensorflow, deep learning systems.",
+    "skills": [
+      "numpy",
+      "tensorflow",
+      "deep learning",
+      "nlp",
+      "sql",
+      "dbt"
+    ],
+    "years_experience": 2,
+    "seniority": "mid",
+    "location": "Hyderabad",
+    "remote_ok": true,
+    "education": "self-taught",
+    "past_roles": [
+      "Senior Data Scientist",
+      "Analytics Engineer"
+    ],
+    "industries": [
+      "edtech",
+      "e-commerce"
+    ],
+    "activity": {
+      "last_active_days_ago": 15,
+      "contributions_last_year": 137,
+      "projects_shipped": 9,
+      "open_source": true,
+      "certifications_last_2y": 2,
+      "avg_tenure_months": 22,
+      "job_switches": 2,
+      "endorsements": 40,
+      "response_rate": 0.86
+    }
+  },
+  {
+    "id": "C043",
+    "name": "Arjun Rao",
+    "title": "Data Scientist",
+    "summary": "Data Scientist with 3 years building scikit-learn, tensorflow, nlp systems.",
+    "skills": [
+      "scikit-learn",
+      "tensorflow",
+      "nlp",
+      "llm",
+      "sql",
+      "data engineering"
+    ],
+    "years_experience": 3,
+    "seniority": "mid",
+    "location": "Pune",
+    "remote_ok": true,
+    "education": "B.E.",
+    "past_roles": [
+      "Backend Engineer",
+      "Research Scientist"
+    ],
+    "industries": [
+      "e-commerce",
+      "fintech"
+    ],
+    "activity": {
+      "last_active_days_ago": 121,
+      "contributions_last_year": 91,
+      "projects_shipped": 4,
+      "open_source": true,
+      "certifications_last_2y": 1,
+      "avg_tenure_months": 14,
+      "job_switches": 3,
+      "endorsements": 25,
+      "response_rate": 0.35
+    }
+  },
+  {
+    "id": "C044",
+    "name": "Krishna Verma",
+    "title": "Applied Scientist",
+    "summary": "Applied Scientist with 8 years building python, pandas, nlp systems.",
+    "skills": [
+      "python",
+      "pandas",
+      "nlp",
+      "tensorflow",
+      "machine learning",
+      "numpy",
+      "terraform"
+    ],
+    "years_experience": 8,
+    "seniority": "principal",
+    "location": "Delhi NCR",
+    "remote_ok": true,
+    "education": "MSc Data Science",
+    "past_roles": [
+      "Senior Data Scientist",
+      "Software Engineer"
+    ],
+    "industries": [
+      "edtech",
+      "saas"
+    ],
+    "activity": {
+      "last_active_days_ago": 5,
+      "contributions_last_year": 143,
+      "projects_shipped": 4,
+      "open_source": true,
+      "certifications_last_2y": 3,
+      "avg_tenure_months": 35,
+      "job_switches": 1,
+      "endorsements": 26,
+      "response_rate": 0.68
+    }
+  },
+  {
+    "id": "C045",
+    "name": "Divya Iyer",
+    "title": "Applied Scientist",
+    "summary": "Applied Scientist with 5 years building llm, machine learning, scikit-learn systems.",
+    "skills": [
+      "llm",
+      "machine learning",
+      "scikit-learn",
+      "tensorflow",
+      "pytorch",
+      "deep learning",
+      "aws"
+    ],
+    "years_experience": 5,
+    "seniority": "senior",
+    "location": "Remote",
+    "remote_ok": true,
+    "education": "B.Tech CS",
+    "past_roles": [
+      "Full-Stack Engineer",
+      "Data Engineer"
+    ],
+    "industries": [
+      "fintech",
+      "healthtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 133,
+      "contributions_last_year": 50,
+      "projects_shipped": 4,
+      "open_source": true,
+      "certifications_last_2y": 2,
+      "avg_tenure_months": 25,
+      "job_switches": 4,
+      "endorsements": 28,
+      "response_rate": 0.44
+    }
+  },
+  {
+    "id": "C046",
+    "name": "Akash Sharma",
+    "title": "Frontend Engineer",
+    "summary": "Frontend Engineer with 5 years building javascript, react, graphql systems.",
+    "skills": [
+      "javascript",
+      "react",
+      "graphql",
+      "node.js",
+      "python"
+    ],
+    "years_experience": 5,
+    "seniority": "senior",
+    "location": "Delhi NCR",
+    "remote_ok": true,
+    "education": "M.Tech AI",
+    "past_roles": [
+      "ML Engineer",
+      "Software Engineer"
+    ],
+    "industries": [
+      "fintech",
+      "healthtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 75,
+      "contributions_last_year": 49,
+      "projects_shipped": 4,
+      "open_source": false,
+      "certifications_last_2y": 2,
+      "avg_tenure_months": 14,
+      "job_switches": 3,
+      "endorsements": 12,
+      "response_rate": 0.7
+    }
+  },
+  {
+    "id": "C900",
+    "name": "Aisha Khan",
+    "title": "Senior Machine Learning Engineer",
+    "summary": "Senior MLE shipping LLM and NLP products end to end; strong PyTorch.",
+    "skills": [
+      "python",
+      "machine learning",
+      "deep learning",
+      "pytorch",
+      "nlp",
+      "llm",
+      "aws"
+    ],
+    "years_experience": 6,
+    "seniority": "senior",
+    "location": "Bengaluru",
+    "remote_ok": true,
+    "education": "M.Tech AI",
+    "past_roles": [
+      "ML Engineer",
+      "Applied Scientist"
+    ],
+    "industries": [
+      "fintech",
+      "saas"
+    ],
+    "activity": {
+      "last_active_days_ago": 1,
+      "contributions_last_year": 303,
+      "projects_shipped": 7,
+      "open_source": true,
+      "certifications_last_2y": 3,
+      "avg_tenure_months": 20,
+      "job_switches": 1,
+      "endorsements": 36,
+      "response_rate": 0.62
+    }
+  },
+  {
+    "id": "C901",
+    "name": "Tenzin Dorjee",
+    "title": "Independent AI Developer",
+    "summary": "Self-taught builder. Shipped 9 open-source GPT/transformer apps this year; deep PyTorch and Hugging Face work, fine-tuning LLMs on a budget.",
+    "skills": [
+      "python",
+      "pytorch",
+      "huggingface",
+      "langchain"
+    ],
+    "years_experience": 3,
+    "seniority": "mid",
+    "location": "Remote",
+    "remote_ok": true,
+    "education": "self-taught",
+    "past_roles": [
+      "Indie Developer"
+    ],
+    "industries": [
+      "saas"
+    ],
+    "activity": {
+      "last_active_days_ago": 2,
+      "contributions_last_year": 380,
+      "projects_shipped": 11,
+      "open_source": true,
+      "certifications_last_2y": 3,
+      "avg_tenure_months": 28,
+      "job_switches": 1,
+      "endorsements": 64,
+      "response_rate": 0.9
+    }
+  },
+  {
+    "id": "C902",
+    "name": "Rajat Malhotra",
+    "title": "ML Engineer",
+    "summary": "Machine learning, deep learning, NLP, LLM, PyTorch, TensorFlow expert.",
+    "skills": [
+      "python",
+      "machine learning",
+      "deep learning",
+      "pytorch",
+      "tensorflow",
+      "nlp",
+      "llm",
+      "scikit-learn",
+      "pandas",
+      "numpy",
+      "aws",
+      "gcp"
+    ],
+    "years_experience": 4,
+    "seniority": "mid",
+    "location": "Delhi NCR",
+    "remote_ok": false,
+    "education": "B.Tech CS",
+    "past_roles": [
+      "ML Engineer"
+    ],
+    "industries": [
+      "edtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 631,
+      "contributions_last_year": 3,
+      "projects_shipped": 2,
+      "open_source": false,
+      "certifications_last_2y": 0,
+      "avg_tenure_months": 4,
+      "job_switches": 7,
+      "endorsements": 7,
+      "response_rate": 0.23
+    }
+  },
+  {
+    "id": "C903",
+    "name": "Sunita Iyer",
+    "title": "Principal Applied Scientist",
+    "summary": "15 years leading ML org; research to production at scale.",
+    "skills": [
+      "python",
+      "machine learning",
+      "deep learning",
+      "pytorch",
+      "nlp",
+      "llm",
+      "aws",
+      "kubernetes"
+    ],
+    "years_experience": 15,
+    "seniority": "principal",
+    "location": "Bengaluru",
+    "remote_ok": true,
+    "education": "PhD ML",
+    "past_roles": [
+      "Principal Scientist",
+      "ML Lead"
+    ],
+    "industries": [
+      "fintech",
+      "healthtech"
+    ],
+    "activity": {
+      "last_active_days_ago": 47,
+      "contributions_last_year": 77,
+      "projects_shipped": 6,
+      "open_source": true,
+      "certifications_last_2y": 2,
+      "avg_tenure_months": 15,
+      "job_switches": 4,
+      "endorsements": 29,
+      "response_rate": 0.51
+    }
+  }
+]

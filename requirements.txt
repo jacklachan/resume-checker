@@ -1,0 +1,8 @@
+# Core (required) — pure-numpy engine, runs fully offline.
+numpy>=1.24
+PyYAML>=6.0
+
+# Optional — true dense semantics. Enable with `--backend st`.
+# Needs torch wheels for your Python; the engine auto-falls back to the
+# numpy hashing backend if these are missing, so install only if available.
+# sentence-transformers>=2.2

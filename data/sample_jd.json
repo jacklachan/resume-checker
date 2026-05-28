@@ -1,0 +1,15 @@
+{
+  "title": "Senior Machine Learning Engineer — Applied LLM Team",
+  "must_have_skills": ["python", "pytorch", "machine learning", "nlp", "llm", "aws"],
+  "nice_to_have_skills": ["kubernetes", "ci/cd", "tensorflow", "open source"],
+  "min_years": 4,
+  "max_years": 8,
+  "seniority": "senior",
+  "location": "Remote",
+  "remote_ok": true,
+  "responsibilities": [
+    "Fine-tune and evaluate large language models",
+    "Build NLP pipelines and low-latency inference services",
+    "Deploy and operate models on AWS"
+  ]
+}

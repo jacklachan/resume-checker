@@ -1,0 +1,28 @@
+# Scoring configuration — tune without touching code.
+# Weights are auto-normalized; relative magnitude is what matters.
+
+weights:
+  semantic: 0.35      # contextual JD<->profile fit (beyond keywords)
+  skill: 0.30         # must/nice coverage with adjacent-skill credit
+  experience: 0.15    # years + seniority alignment
+  behavioral: 0.20    # activity / engagement signals
+
+related_skill_credit: 0.5   # credit when only an adjacent skill is held
+nice_to_have_bonus: 0.15    # max lift from nice-to-haves
+overqualified_penalty: 0.15 # max penalty for far exceeding max_years
+
+# hidden-gem detection thresholds
+gem_semantic_min: 0.58
+gem_behavioral_min: 0.60
+gem_skill_min: 0.40
+gem_skill_max: 0.70
+
+behavioral_weights:
+  recency: 0.20
+  contributions: 0.20
+  projects: 0.15
+  open_source: 0.08
+  certifications: 0.07
+  tenure: 0.12
+  endorsements: 0.08
+  responsiveness: 0.10

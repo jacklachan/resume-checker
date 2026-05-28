@@ -1,0 +1,18 @@
+Senior Machine Learning Engineer — Applied LLM Team
+
+We're building production LLM-powered features and need an engineer who can take
+models from research to reliable, low-latency services. You'll fine-tune and
+evaluate large language models, build NLP pipelines, and ship them on AWS.
+
+Requirements:
+- 4+ years building machine learning systems in production
+- Strong Python and PyTorch
+- Hands-on experience with NLP and large language models (LLM)
+- Comfortable deploying on AWS
+
+Nice to have:
+- Open-source contributions
+- Experience with Kubernetes and CI/CD
+- Familiarity with TensorFlow
+
+We value builders who ship. Show us projects, not just keywords. Remote-friendly.
